@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ne">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>बिष्टा परिवार इतिहास</title>
+    <style>
+        body {
+            font-family: 'Noto Sans', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #fffaf0;
+            color: #333;
+        }
+        header {
+            background-color: #800000;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            display: flex;
+            justify-content: center;
+            background-color: #a52a2a;
+        }
+        nav a {
+            color: white;
+            padding: 15px 20px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            background-color: #8b0000;
+        }
+        section {
+            padding: 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+        h1, h2 {
+            color: #800000;
+        }
+        .family-tree {
+            margin-top: 20px;
+            padding-left: 20px;
+        }
+        .family-member {
+            margin: 5px 0;
+            cursor: pointer;
+        }
+        footer {
+            background-color: #800000;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 40px;
+        }
+        .contact-form input, .contact-form textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 5px 0 15px 0;
+            border: 1px solid #ccc;
+        }
+        .contact-form button {
+            background-color: #a52a2a;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+        }
+        .contact-form button:hover {
+            background-color: #8b0000;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>बिष्टा परिवारको इतिहास</h1>
+    <p>रुकुम (पश्चिम) मूल आत्रय गोत्र</p>
+</header>
+
+<nav>
+    <a href="#home">होम</a>
+    <a href="#history">इतिहास</a>
+    <a href="#family">वंशावली</a>
+    <a href="#culture">संस्कृति</a>
+    <a href="#contact">सम्पर्क</a>
+</nav>
+
+<section id="home">
+    <h2>स्वागत छ!</h2>
+    <p>धर्मराज बिष्ट परिवारको इतिहास र परम्परा यहाँ प्रस्तुत गरिएको छ। हाम्रो उद्देश्य बिष्टा थरको गौरवशाली इतिहास, आत्रय गोत्र र सांस्कृतिक पहिचानलाई सबैसँग साझा गर्नु हो।</p>
+</section>
+
+<section id="history">
+    <h2>इतिहास</h2>
+    <p>बिष्टा थर नेपाल तथा भारतका उत्तराखण्ड क्षेत्रमा प्राचीन कालदेखि पाइन्छ। रुकुम क्षेत्रका बिष्टाहरू क्षत्रिय/योद्धा वर्गमा पर्छन्। बिष्टाहरूलाई प्राचीन समयमा प्रशासन, भूमि व्यवस्थापन र सुरक्षा जिम्मेवारी दिइन्थ्यो।</p>
+    <p>गोत्र: आत्रय<br>
+    मूल घर: रुकुम (पश्चिम)<br>
+    प्रमुख भूमिका: प्रशासन, सेना, भूमि व्यवस्थापन</p>
+</section>
+
+<section id="family">
+    <h2>वंशावली (Family Tree)</h2>
+    <div class="family-tree">
+        <div class="family-member" onclick="toggleChildren(this)">हर्कबहादुर बिष्ट (बुबा)</div>
+        <div style="margin-left: 20px; display:none;">
+            <div class="family-member">धर्मराज बिष्ट (तपाईं)</div>
+        </div>
+    </div>
+</section>
+
+<section id="culture">
+    <h2>संस्कृति र परम्परा</h2>
+    <p>बिष्टा परिवारको परम्परा: दशैं, तीज, माघे संक्रान्ति जस्ता प्रमुख पर्वहरू। कुलदेवी/कुलदेवताको पूजा। पारिवारिक मूल्य: वीरता, इमान्दारी, अनुशासन, समाज–देश सेवा।</p>
+</section>
+
+<section id="contact">
+    <h2>सम्पर्क</h2>
+    <form class="contact-form">
+        <input type="text" placeholder="तपाईंको नाम" required>
+        <input type="email" placeholder="ईमेल ठेगाना" required>
+        <textarea placeholder="सन्देश" rows="5" required></textarea>
+        <button type="submit">पठाउनुहोस्</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2025 बिष्टा परिवार। सबै अधिकार सुरक्षित।</p>
+</footer>
+
+<script>
+    const members = document.querySelectorAll('.family-member');
+    members.forEach(member => {
+        member.addEventListener('click', function() {
+            const child = this.nextElementSibling;
+            if(child) {
+                child.style.display = child.style.display === 'none' ? 'block' : 'none';
+            }
+        });
+    });
+</script>
+
+</body>
+</html>
